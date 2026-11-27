@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Scripts](https://img.shields.io/badge/Scripts-7%2F30-brightgreen)](ROADMAP.md)
+[![Scripts](https://img.shields.io/badge/Scripts-8%2F30-brightgreen)](ROADMAP.md)
 
 > A growing Python toolkit for cybersecurity & security analysis — built on my journey to becoming a Security Analyst.
 

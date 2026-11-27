@@ -25,8 +25,8 @@
 |---|--------|--------|-----------------|--------|
 | 6 | `host_discovery.py` | `scanning/` | ICMP ping sweep, ARP scanning, alive host detection | ✅ Done |
 | 7 | `port_scanner.py` | `scanning/` | TCP connect/SYN scan, common ports, service detection | ✅ Done |
-| 8 | `banner_grabber.py` | `scanning/` | Socket connections, service version fingerprinting | ⏳ Next |
-| 9 | `network_mapper.py` | `scanning/` | Subnet enumeration, OS detection, topology mapping | ⬜ |
+| 8 | `banner_grabber.py` | `scanning/` | Socket connections, service version fingerprinting | ✅ Done |
+| 9 | `network_mapper.py` | `scanning/` | Subnet enumeration, OS detection, topology mapping | ⏳ Next |
 | 10 | `vuln_scanner.py` | `scanning/` | CVE lookup, NSE script integration, risk scoring | ⬜ |
 
 ---
@@ -102,4 +102,4 @@ Each session we will:
 
 ---
 
-*Last updated: 2026-10-31 • Roadmap version 1.0*
+*Last updated: 2026-11-27 • Roadmap version 1.0*
